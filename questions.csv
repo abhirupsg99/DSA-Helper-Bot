@@ -1,0 +1,37 @@
+id,title,link,difficulty,data_structure
+1,"Two Sum",https://leetcode.com/problems/two-sum/,Easy,Array
+2,"Merge Sorted Array",https://leetcode.com/problems/merge-sorted-array/,Easy,Array
+3,3Sum,https://leetcode.com/problems/3sum/,Medium,Array
+4,"Container With Most Water",https://leetcode.com/problems/container-with-most-water/,Medium,Array
+5,"First Missing Positive",https://leetcode.com/problems/first-missing-positive/,Hard,Array
+6,"Median of Two Sorted Arrays",https://leetcode.com/problems/median-of-two-sorted-arrays/,Hard,Array
+7,"Reverse Linked List",https://leetcode.com/problems/reverse-linked-list/,Easy,LinkedList
+8,"Merge Two Sorted Lists",https://leetcode.com/problems/merge-two-sorted-lists/,Easy,LinkedList
+9,"Add Two Numbers",https://leetcode.com/problems/add-two-numbers/,Medium,LinkedList
+10,"Odd Even Linked List",https://leetcode.com/problems/odd-even-linked-list/,Medium,LinkedList
+11,"Merge k Sorted Lists",https://leetcode.com/problems/merge-k-sorted-lists/,Hard,LinkedList
+12,"Reverse Nodes in k-Group",https://leetcode.com/problems/reverse-nodes-in-k-group/,Hard,LinkedList
+13,"Valid Parentheses",https://leetcode.com/problems/valid-parentheses/,Easy,Stack
+14,"Min Stack",https://leetcode.com/problems/min-stack/,Easy,Stack
+15,"Daily Temperatures",https://leetcode.com/problems/daily-temperatures/,Medium,Stack
+16,"Next Greater Element II",https://leetcode.com/problems/next-greater-element-ii/,Medium,Stack
+17,"Largest Rectangle in Histogram",https://leetcode.com/problems/largest-rectangle-in-histogram/,Hard,Stack
+18,"Maximal Rectangle",https://leetcode.com/problems/maximal-rectangle/,Hard,Stack
+19,"Implement Queue using Stacks",https://leetcode.com/problems/implement-queue-using-stacks/,Easy,Queue
+20,"Moving Average from Data Stream",https://leetcode.com/problems/moving-average-from-data-stream/,Easy,Queue
+21,"Design Circular Queue",https://leetcode.com/problems/design-circular-queue/,Medium,Queue
+22,"Number of Recent Calls",https://leetcode.com/problems/number-of-recent-calls/,Medium,Queue
+23,"Sliding Window Maximum",https://leetcode.com/problems/sliding-window-maximum/,Hard,Queue
+24,"Shortest Subarray with Sum at Least K",https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/,Hard,Queue
+25,"Symmetric Tree",https://leetcode.com/problems/symmetric-tree/,Easy,Tree
+26,"Maximum Depth of Binary Tree",https://leetcode.com/problems/maximum-depth-of-binary-tree/,Easy,Tree
+27,"Binary Tree Inorder Traversal",https://leetcode.com/problems/binary-tree-inorder-traversal/,Medium,Tree
+28,"Construct Binary Tree from Preorder and Inorder Traversal",https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/,Medium,Tree
+29,"Binary Tree Maximum Path Sum",https://leetcode.com/problems/binary-tree-maximum-path-sum/,Hard,Tree
+30,"Serialize and Deserialize Binary Tree",https://leetcode.com/problems/serialize-and-deserialize-binary-tree/,Hard,Tree
+31,"Find the Town Judge",https://leetcode.com/problems/find-the-town-judge/,Easy,Graph
+32,"Route Between Nodes LCCI",https://leetcode.com/problems/route-between-nodes-lcci/,Easy,Graph
+33,"Course Schedule",https://leetcode.com/problems/course-schedule/,Medium,Graph
+34,"Number of Islands",https://leetcode.com/problems/number-of-islands/,Medium,Graph
+35,"Word Ladder II",https://leetcode.com/problems/word-ladder-ii/,Hard,Graph
+36,"Shortest Path in a Grid with Obstacles Elimination",https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination/,Hard,Graph
